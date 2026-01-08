@@ -1,0 +1,145 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@400;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --background: hsl(42, 67%, 97%);
+  --foreground: hsl(21, 47%, 14%);
+  --card: hsl(0, 0%, 100%);
+  --card-foreground: hsl(21, 47%, 14%);
+  --popover: hsl(0, 0%, 100%);
+  --popover-foreground: hsl(21, 47%, 14%);
+  --primary: hsl(26, 78%, 46%);
+  --primary-foreground: hsl(0, 0%, 100%);
+  --secondary: hsl(21, 47%, 14%);
+  --secondary-foreground: hsl(0, 0%, 100%);
+  --muted: hsl(38, 18%, 90%);
+  --muted-foreground: hsl(21, 47%, 14%);
+  --accent: hsl(42, 67%, 92%);
+  --accent-foreground: hsl(26, 78%, 46%);
+  --destructive: hsl(0, 84%, 60%);
+  --destructive-foreground: hsl(0, 0%, 100%);
+  --border: hsl(38, 18%, 85%);
+  --input: hsl(42, 67%, 95%);
+  --ring: hsl(26, 78%, 46%);
+  --chart-1: hsl(26, 78%, 46%);
+  --chart-2: hsl(120, 61%, 34%);
+  --chart-3: hsl(43, 89%, 55%);
+  --chart-4: hsl(120, 61%, 34%);
+  --chart-5: hsl(343, 75%, 51%);
+  --sidebar: hsl(0, 0%, 100%);
+  --sidebar-foreground: hsl(21, 47%, 14%);
+  --sidebar-primary: hsl(26, 78%, 46%);
+  --sidebar-primary-foreground: hsl(0, 0%, 100%);
+  --sidebar-accent: hsl(42, 67%, 92%);
+  --sidebar-accent-foreground: hsl(26, 78%, 46%);
+  --sidebar-border: hsl(38, 18%, 85%);
+  --sidebar-ring: hsl(26, 78%, 46%);
+  --font-sans: 'Inter', sans-serif;
+  --font-serif: 'Playfair Display', serif;
+  --font-mono: 'Geist Mono', monospace;
+  --radius: 1rem;
+  --ethiopian-primary: hsl(26, 78%, 46%);
+  --ethiopian-green: hsl(120, 61%, 34%);
+  --ethiopian-gold: hsl(43, 89%, 55%);
+  --ethiopian-brown: hsl(30, 45%, 27%);
+  --ethiopian-cream: hsl(42, 67%, 97%);
+  --ethiopian-text: hsl(21, 47%, 14%);
+}
+
+.dark {
+  --background: hsl(21, 47%, 8%);
+  --foreground: hsl(42, 67%, 90%);
+  --card: hsl(21, 35%, 12%);
+  --card-foreground: hsl(42, 67%, 90%);
+  --popover: hsl(21, 47%, 8%);
+  --popover-foreground: hsl(42, 67%, 90%);
+  --primary: hsl(26, 78%, 46%);
+  --primary-foreground: hsl(0, 0%, 100%);
+  --secondary: hsl(42, 67%, 92%);
+  --secondary-foreground: hsl(21, 47%, 14%);
+  --muted: hsl(21, 35%, 15%);
+  --muted-foreground: hsl(30, 20%, 60%);
+  --accent: hsl(21, 35%, 18%);
+  --accent-foreground: hsl(26, 78%, 46%);
+  --destructive: hsl(0, 84%, 60%);
+  --destructive-foreground: hsl(0, 0%, 100%);
+  --border: hsl(21, 35%, 20%);
+  --input: hsl(21, 35%, 18%);
+  --ring: hsl(26, 78%, 46%);
+  --chart-1: hsl(26, 78%, 46%);
+  --chart-2: hsl(120, 61%, 34%);
+  --chart-3: hsl(43, 89%, 55%);
+  --chart-4: hsl(120, 61%, 34%);
+  --chart-5: hsl(343, 75%, 51%);
+  --sidebar: hsl(21, 35%, 12%);
+  --sidebar-foreground: hsl(42, 67%, 90%);
+  --sidebar-primary: hsl(26, 78%, 46%);
+  --sidebar-primary-foreground: hsl(0, 0%, 100%);
+  --sidebar-accent: hsl(21, 35%, 18%);
+  --sidebar-accent-foreground: hsl(26, 78%, 46%);
+  --sidebar-border: hsl(21, 35%, 20%);
+  --sidebar-ring: hsl(26, 78%, 46%);
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply font-sans antialiased bg-background text-foreground;
+  }
+}
+
+@layer utilities {
+  .ethiopian-primary {
+    color: var(--ethiopian-primary);
+  }
+  
+  .bg-ethiopian-primary {
+    background-color: var(--ethiopian-primary);
+  }
+  
+  .ethiopian-green {
+    color: var(--ethiopian-green);
+  }
+  
+  .bg-ethiopian-green {
+    background-color: var(--ethiopian-green);
+  }
+  
+  .ethiopian-gold {
+    color: var(--ethiopian-gold);
+  }
+  
+  .bg-ethiopian-gold {
+    background-color: var(--ethiopian-gold);
+  }
+  
+  .ethiopian-brown {
+    color: var(--ethiopian-brown);
+  }
+  
+  .bg-ethiopian-brown {
+    background-color: var(--ethiopian-brown);
+  }
+  
+  .ethiopian-cream {
+    color: var(--ethiopian-cream);
+  }
+  
+  .bg-ethiopian-cream {
+    background-color: var(--ethiopian-cream);
+  }
+  
+  .ethiopian-text {
+    color: var(--ethiopian-text);
+  }
+  
+  .bg-ethiopian-text {
+    background-color: var(--ethiopian-text);
+  }
+}
